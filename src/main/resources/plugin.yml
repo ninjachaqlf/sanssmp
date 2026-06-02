@@ -1,0 +1,24 @@
+name: SansSMP
+version: 1.0.0
+main: fr.sanssmp.SansSMP
+api-version: '1.21'
+author: SansSMP
+description: Épées custom et rituel légendaire pour le Sans SMP.
+
+commands:
+  rituel:
+    description: Fait apparaître une épée légendaire en l'air pendant 2 minutes, puis elle tombe.
+    usage: /rituel [dash|foudre|glace|vampire|vide|explosive]
+    permission: sanssmp.rituel
+  epee:
+    description: Donne une épée custom à un joueur.
+    usage: /epee <dash|foudre|glace|vampire|vide|explosive> [joueur]
+    permission: sanssmp.epee
+
+permissions:
+  sanssmp.rituel:
+    description: Permet de lancer un rituel.
+    default: op
+  sanssmp.epee:
+    description: Permet de se donner des épées custom.
+    default: op
